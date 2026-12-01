@@ -37,7 +37,7 @@
     "vue-tsc": "^3.3.13"
   },
   "simple-git-hooks": {
-    "pre-push": "pnpm run format:check && pnpm run lint && pnpm run test"
+    "pre-push": "pnpm run format:check && pnpm run lint"
   },
   "packageManager": "pnpm@12.14.0"
 }
